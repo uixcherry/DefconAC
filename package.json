@@ -23,12 +23,18 @@
       "package.json"
     ],
     "win": {
-      "target": "portable",
+      "target": [
+        "nsis",
+        "zip"
+      ],
       "icon": "build/icon.ico",
       "requestedExecutionLevel": "requireAdministrator"
     },
-    "portable": {
-      "artifactName": "Defcon-${version}-Portable.${ext}"
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": false,
+      "artifactName": "Defcon-${version}-Setup.${ext}"
     }
   },
   "dependencies": {
