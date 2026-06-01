@@ -1,0 +1,30 @@
+DEFCON NON-COMMERCIAL PUBLIC LICENSE (DNCPL-1.0)
+
+Copyright (c) 2026 uixcherry (https://github.com/uixcherry/DefconAC). All rights reserved.
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. DEFINITIONS
+"Software" refers to the Defcon Anti-Cheat Forensic Workstation codebase, binary distributions, documentation, and associated assets.
+"You" (or "Your") refers to an individual or legal entity exercising permissions granted by this License.
+
+2. GRANT OF LICENSE
+Subject to the terms and conditions of this License, the Author hereby grants You a worldwide, royalty-free, non-exclusive, non-transferable license to:
+   a. Run, use, and execute the Software for personal, educational, research, and non-commercial community gaming purposes (e.g., non-profit community tournament hosting, local community league matches).
+   b. Modify, patch, or adapt the Software to fit Your local community server needs.
+   c. Distribute modifications or copies of the Software, provided that such distribution is done completely free of charge and under the terms of this same License.
+
+3. COMMERCIAL RESTRICTIONS AND PROHIBITIONS
+You are STRICTLY PROHIBITED from:
+   a. Selling, reselling, renting, leasing, sub-licensing, or distributing the Software (or any derivative works thereof) for direct or indirect financial gain.
+   b. Integrating the Software into commercial platforms, paid gaming leagues, or subscription-based server protection systems without explicit prior written consent from the Author.
+   c. Using the Software to provide paid commercial forensic services, consulting, or auditing services for direct financial compensation.
+
+4. ATTRIBUTION AND DOCUMENTATION
+Any copies or substantial portions of the Software, including derivative works or community distributions, must retain:
+   a. The original copyright notice: "Copyright (c) 2026 uixcherry (https://github.com/uixcherry/DefconAC)".
+   b. A copy of this LICENSE file.
+   c. A clear visible notice stating that the Software is distributed under the Defcon Non-Commercial Public License.
+
+5. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
